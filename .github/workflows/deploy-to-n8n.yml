@@ -1,0 +1,28 @@
+name: Sync GitHub to n8n
+
+on:
+  push:
+    branches: [ "main" ]
+    paths:
+      - 'discord-bot.json'
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Repo auschecken
+        uses: actions/checkout@v4
+
+      - name: Workflow in n8n aktualisieren
+        run: |
+          curl -X PUT "http://n8n:5678/api/v1/workflows/${{ secrets.WORKFLOW_ID }}" \
+            -H "X-N8N-API-KEY: ${{ secrets.N8N_API_KEY }}" \
+            -H "Content-Type: application/json" \
+            -d @discord-bot.json
+
+      - name: Bot-Workflow neu aktivieren
+        run: |
+          curl -X POST "http://n8n:5678/api/v1/workflows/${{ secrets.WORKFLOW_ID }}/deactivate" \
+            -H "X-N8N-API-KEY: ${{ secrets.N8N_API_KEY }}"
+          curl -X POST "http://n8n:5678/api/v1/workflows/${{ secrets.WORKFLOW_ID }}/activate" \
+            -H "X-N8N-API-KEY: ${{ secrets.N8N_API_KEY }}"
