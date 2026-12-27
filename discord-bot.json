@@ -1,1 +1,1463 @@
-{}
+{
+  "connections": {
+    "/aidetect": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "URL extrahieren",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "/bookmark": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "If2",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "/convert": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript4",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/boop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript1": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request2",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript2": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/since",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript3": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request8",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript4": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request9",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript5": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/hug",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript6": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/cuddle",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript7": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/kiss",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript8": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request10",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Embed bauen": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request4",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "HTTP Request1": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript1",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "HTTP Request3": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Embed bauen",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "HTTP Request4": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request5",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "HTTP Request5": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request6",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "HTTP Request7": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript3",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Type 1 response (Test)",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Switch",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request1",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "If2": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request3",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Embed bauen",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Quote": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request7",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Respond to Webhook": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Quote",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Respond to Webhook1": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript8",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/info",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "/aidetect",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "/credits",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript2",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "/bookmark",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Respond to Webhook",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "/convert",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "/echo",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript5",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript6",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript7",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Respond to Webhook1",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "URL extrahieren": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "If1",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "If",
+            "type": "main"
+          }
+        ]
+      ]
+    }
+  },
+  "name": "B1 Command Logic",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "parameters": {
+        "httpMethod": "POST",
+        "options": {},
+        "path": "discord-interactions",
+        "responseMode": "responseNode"
+      },
+      "position": [
+        -736,
+        448
+      ],
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.3
+    },
+    {
+      "name": "If",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "8f3ee073-9634-4df3-8b57-4b164838db3a",
+              "leftValue": "={{ $json.body.type }}",
+              "operator": {
+                "operation": "equals",
+                "type": "number"
+              },
+              "rightValue": 1
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        -560,
+        448
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4
+    },
+    {
+      "name": "Switch",
+      "parameters": {
+        "options": {},
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "c2a13e24-6141-49f8-a08b-be91175582a3",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "info"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "411b7090-035e-41d4-9cb7-5f32e02b977b",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "boop"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "7e73a007-f07a-4aba-a5cc-823734ff7e08",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "aidetect"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "30a04b6a-c81b-4d28-9682-b973964b1321",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "credits"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "282b1fcb-78ac-44e1-917f-00a5dc2c1c4b",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "since"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "82f0fda3-740b-4bfd-ae4f-cb35d3fee8d1",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "bookmark"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "f58e19e0-c8ef-4750-8b0e-70d84f99b0d3",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "Quote"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "87d30e40-5375-4d2a-8576-25df76b08d74",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "convert"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "d3bd252d-09c9-4857-929a-3a662cf794f9",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "echo"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "d18d0510-c972-4524-97bf-6355e40c5fa9",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "hug"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "2a960a04-3dd0-42e0-bef8-47d32f3e24af",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "=cuddle"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "4be6a818-8b75-44e0-957c-b38f3ef00cce",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "kiss"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "a1ca0548-b7f3-4683-90a2-2ca54dba2eef",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "fox"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
+            }
+          ]
+        }
+      },
+      "position": [
+        -320,
+        480
+      ],
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5
+    },
+    {
+      "name": "Type 1 response (Test)",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\n  \"type\": 1,\n  \"data\": {\n    \"content\": \"Bot 1 Sillious\"\n  }\n}\n"
+      },
+      "position": [
+        -320,
+        320
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/boop",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        176
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/info",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\n  \"type\": 4,\n  \"data\": {\n    \"content\": \"Bot 1: Sillious\"\n  }\n}\n"
+      },
+      "position": [
+        240,
+        16
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${absender} boops ${ziel}! :3`,\n  `${absender} reaches out and gives ${ziel} a boop :3`,\n  `SUPRISE BOOP from ${absender} for ${ziel} :3`,\n  `${absender} gave ${ziel} a boop on their snout! :3`,\n  `${absender} has had enough, ${ziel}, shush it :3`,\n  `${absender} reached out their paw and booped ${ziel} on the snoot`,\n  `${ziel} I hope your snout isn’t sensitive, ‘cause ${absender} just booped it!`\n];\n\nconst selbstTexte = [\n  `${absender} gives themselve a boop! :3`,\n  `No one gave ${absender} a boop. So they made it themselve.`,\n  `YAY a boop for ${absender}! Ohh... it was themselve :c`,\n  `haha! ${absender} booped themselves accidentally… or was it purposeful?`,\n  `hehe, ${absender} booped themselves, silly`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        176
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/aidetect",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 5\n}\n"
+      },
+      "position": [
+        240,
+        368
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "URL extrahieren",
+      "parameters": {
+        "jsCode": "const webhookData = $('/aidetect').first().json;\nconst body = webhookData.body ?? webhookData;\nconst options = body.data?.options ?? [];\n\nconst attachmentId = options.find((opt) => opt.type === 11)?.value;\nconst uploadUrl = attachmentId\n  ? body.data?.resolved?.attachments?.[attachmentId]?.url\n  : undefined;\n\nlet linkUrl = options.find((opt) => opt.type === 3)?.value?.trim();\n\n// Wandelt Discord-Proxy-Links (images-ext-1.discordapp.net) in direkte URLs um,\n// damit Sightengine sie zuverlässig laden kann:\nif (linkUrl && linkUrl.includes(\"discordapp.net/external/\")) {\n  const match = linkUrl.match(/\\/https\\/(.+?)(\\?.*)?$/);\n  if (match) {\n    linkUrl = \"https://\" + match[1];\n  }\n}\n\nconst imageUrl = uploadUrl || linkUrl || \"\";\n\nreturn [{\n  json: {\n    imageUrl,\n    appId: body.application_id,\n    interactionToken: body.token\n  }\n}];\n"
+      },
+      "position": [
+        464,
+        368
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "If1",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "939bc03f-bd5b-4cdb-ac17-f864319fa5bf",
+              "leftValue": "={{ $json.imageUrl }}",
+              "operator": {
+                "operation": "notEmpty",
+                "singleValue": true,
+                "type": "string"
+              },
+              "rightValue": ""
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        672,
+        368
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4
+    },
+    {
+      "name": "HTTP Request",
+      "parameters": {
+        "jsonBody": "{\"content\": \"Please upload an image or insert the image link.\"}",
+        "method": "PATCH",
+        "options": {},
+        "sendBody": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
+      },
+      "position": [
+        880,
+        464
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "credentials": {
+        "httpQueryAuth": {
+          "id": "NQ4Kb4TckSzU88ne",
+          "name": "Query Auth account"
+        }
+      },
+      "maxTries": 3,
+      "name": "HTTP Request1",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpQueryAuth",
+        "options": {},
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "models",
+              "value": "genai"
+            },
+            {
+              "name": "url",
+              "value": "={{ $json.imageUrl }}"
+            },
+            {
+              "name": "api_user",
+              "value": "583896360"
+            }
+          ]
+        },
+        "sendQuery": true,
+        "url": "https://api.sightengine.com/1.0/check.json"
+      },
+      "position": [
+        880,
+        272
+      ],
+      "retryOnFail": true,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "Code in JavaScript1",
+      "parameters": {
+        "jsCode": "const res = $input.first().json;\nconst meta = $('URL extrahieren').first().json;\n\nlet nachricht = \"\";\n\nif (res.status !== \"success\" || res.type?.ai_generated === undefined) {\n  const fehler = res.error?.message ?? \"The image could not be loaded or verified.\";\n  nachricht = `❌ **Error:** ${fehler}`;\n} else {\n  const score = res.type.ai_generated; // Wert zwischen 0 und 1\n  const prozent = Math.round(score * 1000) / 10; // z. B. 94.3\n\n  let bewertung = \"🟢 Most likely human made\";\n  if (prozent >= 75) {\n    bewertung = \"🔴 Most likely AI\";\n  } else if (prozent >= 40) {\n    bewertung = \"🟡 Not sure\";\n  }\n\n  nachricht = `**AI-Analysis**\\nPropability: **${prozent} %**\\nResult: ${bewertung}`;\n}\n\nreturn [{\n  json: {\n    nachricht,\n    imageUrl: meta.imageUrl,\n    appId: meta.appId,\n    interactionToken: meta.interactionToken\n  }\n}];\n"
+      },
+      "position": [
+        1104,
+        272
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "HTTP Request2",
+      "parameters": {
+        "jsonBody": "={\n  \"content\": {{ JSON.stringify($json.nachricht) }},\n  \"embeds\": [\n    {\n      \"image\": {\n        \"url\": {{ JSON.stringify($json.imageUrl) }}\n      }\n    }\n  ]\n}\n",
+        "method": "PATCH",
+        "options": {},
+        "sendBody": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
+      },
+      "position": [
+        1312,
+        272
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "/credits",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\n  \"type\": 4,\n  \"data\": {\n    \"embeds\": [\n      {\n        \"title\": \"Credits\",\n        \"color\": 15548997,\n        \"fields\": [\n          {\n            \"name\": \"Bot owned and developed by\",\n            \"value\": \"Ramrun <:siriusgoober:1584698200512798871> \\ncontact: `@ramrun07`\",\n            \"inline\": false\n          },\n          {\n            \"name\": \"Art and Text Assets by\",\n            \"value\": \"Fenn the Dox <:fenngoober:1584699213873414235>\",\n            \"inline\": false\n          }\n        ],\n                \"footer\": {\n          \"text\": \"2026\"\n        }\n      }\n    ]\n  }\n}\n"
+      },
+      "position": [
+        240,
+        544
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript2",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst input = options.find((opt) => opt.name === \"date\")?.value?.trim() ?? \"\";\nconst tzInput = (options.find((opt) => opt.name === \"timezone\")?.value?.trim() || \"Europe/Berlin\").toLowerCase();\n\nlet match = input.match(/^(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:[ T](\\d{1,2}):(\\d{2})(?::(\\d{2}))?)?$/);\nlet year, month, day, hour = 0, minute = 0, second = 0;\n\nif (match) {\n  year = Number(match[1]);\n  month = Number(match[2]);\n  day = Number(match[3]);\n  hour = match[4] !== undefined ? Number(match[4]) : 0;\n  minute = match[5] !== undefined ? Number(match[5]) : 0;\n  second = match[6] !== undefined ? Number(match[6]) : 0;\n} else {\n  match = input.match(/^(\\d{1,2})\\.(\\d{1,2})\\.(\\d{4})(?:[ T](\\d{1,2}):(\\d{2})(?::(\\d{2}))?)?$/);\n  if (match) {\n    day = Number(match[1]);\n    month = Number(match[2]);\n    year = Number(match[3]);\n    hour = match[4] !== undefined ? Number(match[4]) : 0;\n    minute = match[5] !== undefined ? Number(match[5]) : 0;\n    second = match[6] !== undefined ? Number(match[6]) : 0;\n  }\n}\n\nif (!match) {\n  return [{\n    json: {\n      text: \"❌ Invalid format. Please use `YYYY-MM-DD HH:MM` (e.g. `2024-05-10 14:30`) or `DD.MM.YYYY HH:MM`.\"\n    }\n  }];\n}\n\nfunction lastSundayOfMonth(y, mZeroIndexed) {\n  const lastDay = new Date(Date.UTC(y, mZeroIndexed + 1, 0));\n  return lastDay.getUTCDate() - lastDay.getUTCDay();\n}\n\nfunction nthSundayOfMonth(y, mZeroIndexed, n) {\n  const firstDayDow = new Date(Date.UTC(y, mZeroIndexed, 1)).getUTCDay();\n  const firstSunday = 1 + ((7 - firstDayDow) % 7);\n  return firstSunday + (n - 1) * 7;\n}\n\nfunction getOffsetMinutes(y, m, d, h, tz) {\n  const localVal = m * 10000 + d * 100 + h;\n\n  if ([\"europe/berlin\", \"cet\", \"cest\", \"mez\", \"mesz\", \"europe/paris\", \"europe/amsterdam\", \"europe/vienna\", \"europe/zurich\"].includes(tz)) {\n    const marchSun = lastSundayOfMonth(y, 2);\n    const octSun = lastSundayOfMonth(y, 9);\n    const dstStart = 3 * 10000 + marchSun * 100 + 2;\n    const dstEnd = 10 * 10000 + octSun * 100 + 3;\n    return (localVal >= dstStart && localVal < dstEnd) ? 120 : 60;\n  }\n\n  if ([\"europe/london\", \"gmt\", \"bst\", \"uk\"].includes(tz)) {\n    const marchSun = lastSundayOfMonth(y, 2);\n    const octSun = lastSundayOfMonth(y, 9);\n    const dstStart = 3 * 10000 + marchSun * 100 + 1;\n    const dstEnd = 10 * 10000 + octSun * 100 + 2;\n    return (localVal >= dstStart && localVal < dstEnd) ? 60 : 0;\n  }\n\n  if ([\"america/new_york\", \"est\", \"edt\", \"us/eastern\"].includes(tz)) {\n    const marchSun = nthSundayOfMonth(y, 2, 2);\n    const novSun = nthSundayOfMonth(y, 10, 1);\n    const dstStart = 3 * 10000 + marchSun * 100 + 2;\n    const dstEnd = 11 * 10000 + novSun * 100 + 2;\n    return (localVal >= dstStart && localVal < dstEnd) ? -240 : -300;\n  }\n\n  if ([\"america/los_angeles\", \"pst\", \"pdt\", \"us/pacific\"].includes(tz)) {\n    const marchSun = nthSundayOfMonth(y, 2, 2);\n    const novSun = nthSundayOfMonth(y, 10, 1);\n    const dstStart = 3 * 10000 + marchSun * 100 + 2;\n    const dstEnd = 11 * 10000 + novSun * 100 + 2;\n    return (localVal >= dstStart && localVal < dstEnd) ? -420 : -480;\n  }\n\n  if ([\"utc\", \"z\"].includes(tz)) return 0;\n\n  const offMatch = tz.match(/^([+-])(\\d{1,2})(?::?(\\d{2}))?$/);\n  if (offMatch) {\n    const sign = offMatch[1] === \"-\" ? -1 : 1;\n    const hrs = Number(offMatch[2]);\n    const mins = Number(offMatch[3] || 0);\n    return sign * (hrs * 60 + mins);\n  }\n\n  return null;\n}\n\nconst offsetMin = getOffsetMinutes(year, month, day, hour, tzInput);\n\nif (offsetMin === null) {\n  return [{\n    json: {\n      text: \"❌ Unknown timezone. Supported: `Europe/Berlin` (default), `Europe/London`, `America/New_York`, `America/Los_Angeles`, `UTC`, or an offset like `+02:00`.\"\n    }\n  }];\n}\n\nconst utcMs = Date.UTC(year, month - 1, day, hour, minute, second) - offsetMin * 60 * 1000;\nconst start = new Date(utcMs);\nconst now = new Date();\n\nif (isNaN(start.getTime())) {\n  return [{\n    json: {\n      text: \"❌ Invalid date or time provided.\"\n    }\n  }];\n}\n\nif (start > now) {\n  return [{\n    json: {\n      text: \"⏳ That date is still in the future!\"\n    }\n  }];\n}\n\nlet cursor = new Date(start.getTime());\n\nlet years = now.getUTCFullYear() - cursor.getUTCFullYear();\nlet testDate = new Date(cursor.getTime());\ntestDate.setUTCFullYear(cursor.getUTCFullYear() + years);\nif (testDate > now) years--;\ncursor.setUTCFullYear(cursor.getUTCFullYear() + years);\n\nlet months = (now.getUTCFullYear() - cursor.getUTCFullYear()) * 12 + (now.getUTCMonth() - cursor.getUTCMonth());\ntestDate = new Date(cursor.getTime());\ntestDate.setUTCMonth(cursor.getUTCMonth() + months);\nif (testDate > now) months--;\ncursor.setUTCMonth(cursor.getUTCMonth() + months);\n\nlet remSec = Math.floor((now.getTime() - cursor.getTime()) / 1000);\nconst weeks = Math.floor(remSec / 604800);\nremSec %= 604800;\nconst days = Math.floor(remSec / 86400);\nremSec %= 86400;\nconst hours = Math.floor(remSec / 3600);\nremSec %= 3600;\nconst minutes = Math.floor(remSec / 60);\n\nconst parts = [];\nif (years) parts.push(`${years} ${years === 1 ? \"year\" : \"years\"}`);\nif (months) parts.push(`${months} ${months === 1 ? \"month\" : \"months\"}`);\nif (weeks) parts.push(`${weeks} ${weeks === 1 ? \"week\" : \"weeks\"}`);\nif (days) parts.push(`${days} ${days === 1 ? \"day\" : \"days\"}`);\nif (hours) parts.push(`${hours} ${hours === 1 ? \"hour\" : \"hours\"}`);\nif (minutes || parts.length === 0) parts.push(`${minutes} ${minutes === 1 ? \"minute\" : \"minutes\"}`);\n\nconst unix = Math.floor(start.getTime() / 1000);\nconst text = `Since <t:${unix}:F> (<t:${unix}:R>):\\n**${parts.join(\", \")}**`;\n\nreturn [{ json: { text } }];\n"
+      },
+      "position": [
+        240,
+        720
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/since",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n\n"
+      },
+      "position": [
+        464,
+        720
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/bookmark",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\n  \"type\": 5,\n  \"data\": {\n    \"flags\": 64\n  }\n}\n"
+      },
+      "position": [
+        240,
+        912
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "If2",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "755f950c-a663-474d-9364-c431234de14f",
+              "leftValue": "={{ $json.body.guild_id }}",
+              "operator": {
+                "operation": "notEmpty",
+                "singleValue": true,
+                "type": "string"
+              },
+              "rightValue": ""
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        464,
+        912
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4
+    },
+    {
+      "credentials": {
+        "discordBotApi": {
+          "id": "y106myOO4VR0YD3N",
+          "name": "Discord Bot account"
+        }
+      },
+      "name": "HTTP Request3",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "headerParameters": {
+          "parameters": []
+        },
+        "nodeCredentialType": "discordBotApi",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        },
+        "sendHeaders": true,
+        "url": "=https://discord.com/api/v10/channels/{{ $('Webhook').first().json.body.channel_id }}/messages?limit={{ $('Webhook').first().json.body.data.options?.find(o => o.name === 'amount')?.value ?? 10 }}"
+      },
+      "position": [
+        672,
+        832
+      ],
+      "retryOnFail": true,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "credentials": {
+        "discordBotApi": {
+          "id": "y106myOO4VR0YD3N",
+          "name": "Discord Bot account"
+        }
+      },
+      "name": "HTTP Request4",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "headerParameters": {
+          "parameters": []
+        },
+        "jsonBody": "={\n  \"recipient_id\": \"{{ $json.userId }}\"\n}\n",
+        "method": "POST",
+        "nodeCredentialType": "discordBotApi",
+        "options": {},
+        "sendBody": true,
+        "sendHeaders": true,
+        "specifyBody": "json",
+        "url": "https://discord.com/api/v10/users/@me/channels\n"
+      },
+      "position": [
+        1104,
+        928
+      ],
+      "retryOnFail": false,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "credentials": {
+        "discordBotApi": {
+          "id": "y106myOO4VR0YD3N",
+          "name": "Discord Bot account"
+        }
+      },
+      "name": "HTTP Request5",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "headerParameters": {
+          "parameters": []
+        },
+        "jsonBody": "={\n  \"embeds\": [{{ JSON.stringify($('Embed bauen').first().json.embed) }}]\n}\n",
+        "method": "POST",
+        "nodeCredentialType": "discordBotApi",
+        "options": {},
+        "sendBody": true,
+        "sendHeaders": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/channels/{{ $json.id }}/messages\n"
+      },
+      "position": [
+        1312,
+        928
+      ],
+      "retryOnFail": false,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "credentials": {
+        "discordBotApi": {
+          "id": "y106myOO4VR0YD3N",
+          "name": "Discord Bot account"
+        }
+      },
+      "name": "HTTP Request6",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "headerParameters": {
+          "parameters": []
+        },
+        "jsonBody": "={\"content\": \"✅ Bookmark saved! Check your DMs.\"}",
+        "method": "PATCH",
+        "nodeCredentialType": "discordBotApi",
+        "options": {},
+        "sendBody": true,
+        "sendHeaders": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/webhooks/{{ $('Embed bauen').first().json.appId }}/{{ $('Embed bauen').first().json.token }}/messages/@original\n"
+      },
+      "position": [
+        1520,
+        928
+      ],
+      "retryOnFail": false,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "Embed bauen",
+      "parameters": {
+        "jsCode": "const webhook = $('Webhook').first().json.body ?? $('Webhook').first().json;\nconst userId = webhook.member?.user?.id ?? webhook.user?.id;\nconst guildId = webhook.guild_id;\nconst channelId = webhook.channel_id;\nconst interactionId = webhook.id;\nconst note = webhook.data?.options?.find(o => o.name === \"note\")?.value?.trim();\n\n// Extract exact timestamp from Discord Snowflake ID (interactionId)\nconst discordEpoch = 1420070400000n;\nconst createdMs = Number((BigInt(interactionId) >> 22n) + discordEpoch);\nconst unix = Math.floor(createdMs / 1000);\nconst isoTime = new Date(createdMs).toISOString();\n\nlet embed;\n\nif (guildId) {\n  // --- SERVER MODE ---\n  const rawItems = $input.all().map(i => i.json);\n  let msgs = [];\n  if (rawItems.length === 1 && Array.isArray(rawItems[0].data)) {\n    msgs = rawItems[0].data;\n  } else if (rawItems.length === 1 && Array.isArray(rawItems[0].body)) {\n    msgs = rawItems[0].body;\n  } else if (Array.isArray(rawItems[0])) {\n    msgs = rawItems[0];\n  } else {\n    msgs = rawItems;\n  }\n\n  if (!Array.isArray(msgs) || msgs.length === 0 || msgs[0].message || msgs[0].error) {\n    // Fallback if bot is not on that server or lacks Read Message History permission\n    const jumpUrl = `https://discord.com/channels/${guildId}/${channelId}/${interactionId}`;\n    embed = {\n      title: note ? `🔖 ${note}` : \"🔖 Server Timestamp Bookmark\",\n      url: jumpUrl,\n      description: `Saved at <t:${unix}:F> (<t:${unix}:R>)\\n*(Message history unavailable — bot is not in this server or lacks read permissions)*`,\n      color: 5793266,\n      fields: [\n        {\n          name: \"Jump Link\",\n          value: `<#${channelId}> • [Jump to this point in chat](${jumpUrl})`,\n          inline: false\n        }\n      ],\n      timestamp: isoTime\n    };\n  } else {\n    const sorted = [...msgs].reverse();\n    const jumpUrl = `https://discord.com/channels/${guildId}/${channelId}/${sorted[0].id}`;\n    const latestJumpUrl = `https://discord.com/channels/${guildId}/${channelId}/${sorted[sorted.length - 1].id}`;\n\n    const lines = sorted.map(m => {\n      const mUnix = Math.floor(new Date(m.timestamp).getTime() / 1000);\n      const author = m.author?.global_name || m.author?.username || \"Unknown\";\n      let text = (m.content || \"\").replace(/\\n+/g, \" \").trim();\n      if (!text && m.attachments?.length) text = `*[${m.attachments.length} attachment(s)]*`;\n      if (!text && m.embeds?.length) text = `*[Embed]*`;\n      if (!text) text = `*[No text]*`;\n      if (text.length > 160) text = text.slice(0, 157) + \"...\";\n      return `<t:${mUnix}:t> **${author}:** ${text}`;\n    });\n\n    let description = lines.join(\"\\n\");\n    if (description.length > 3800) {\n      description = description.slice(0, 3797) + \"...\";\n    }\n\n    embed = {\n      title: note ? `🔖 ${note}` : `🔖 Chat Bookmark (${sorted.length} messages)`,\n      url: jumpUrl,\n      description,\n      color: 5793266,\n      fields: [\n        {\n          name: \"Channel & Jump Links\",\n          value: `<#${channelId}> • [Jump to first](${jumpUrl}) • [Jump to last](${latestJumpUrl})`,\n          inline: false\n        }\n      ],\n      timestamp: isoTime\n    };\n  }\n} else {\n  // --- DM / GROUP DM MODE ---\n  const jumpUrl = `https://discord.com/channels/@me/${channelId}/${interactionId}`;\n  embed = {\n    title: note ? `🔖 ${note}` : \"🔖 DM Timestamp Bookmark\",\n    url: jumpUrl,\n    description: `Saved at <t:${unix}:F> (<t:${unix}:R>)`,\n    color: 5793266,\n    fields: [\n      {\n        name: \"Jump Link\",\n        value: `[Jump to this point in DM](${jumpUrl})`,\n        inline: false\n      }\n    ],\n    timestamp: isoTime\n  };\n}\n\nreturn [{\n  json: {\n    userId,\n    appId: webhook.application_id,\n    token: webhook.token,\n    embed\n  }\n}];\n"
+      },
+      "position": [
+        880,
+        928
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "Quote",
+      "parameters": {
+        "jsCode": "const webhook = $('Webhook').first().json.body ?? $('Webhook').first().json;\nconst targetId = webhook.data.target_id;\nconst msg = webhook.data.resolved.messages[targetId];\nconst author = msg.author;\n\nconst displayName = author.global_name || author.username;\nconst username = `@${author.username}`;\n\nconst avatarUrl = author.avatar\n  ? `https://cdn.discordapp.com/avatars/${author.id}/${author.avatar}.png?size=512`\n  : `https://cdn.discordapp.com/embed/avatars/0.png`;\n\nlet text = (msg.content || \"\").trim();\nif (!text && msg.attachments?.length) text = \"[Bild / Anhang]\";\nif (!text) text = \"[Kein Text]\";\nif (text.length > 500) text = text.slice(0, 497) + \"...\";\n\nconst query = [\n  `text=${encodeURIComponent(text)}`,\n  `name=${encodeURIComponent(displayName)}`,\n  `username=${encodeURIComponent(username)}`,\n  `avatar=${encodeURIComponent(avatarUrl)}`,\n  `bw=1`,\n  `shape=cover`\n].join(\"&\");\n\nreturn [{\n  json: {\n    appId: webhook.application_id,\n    token: webhook.token,\n    imageApiUrl: `https://typefully-ai.typefully.workers.dev/v1/discord-quote?${query}`\n  }\n}];\n"
+      },
+      "position": [
+        464,
+        1120
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "HTTP Request7",
+      "parameters": {
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        },
+        "url": "={{ $json.imageApiUrl }}"
+      },
+      "position": [
+        672,
+        1120
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "HTTP Request8",
+      "parameters": {
+        "bodyParameters": {
+          "parameters": [
+            {
+              "inputDataFieldName": "data",
+              "name": "files[0]",
+              "parameterType": "formBinaryData"
+            },
+            {
+              "name": "payload_json",
+              "value": "{\"content\": \"\"}"
+            }
+          ]
+        },
+        "contentType": "multipart-form-data",
+        "method": "PATCH",
+        "options": {},
+        "sendBody": true,
+        "url": "=https://discord.com/api/v10/webhooks/{{ $('Quote').first().json.appId }}/{{ $('Quote').first().json.token }}/messages/@original"
+      },
+      "position": [
+        1104,
+        1120
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "Respond to Webhook",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\"type\": 5}"
+      },
+      "position": [
+        240,
+        1120
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript3",
+      "parameters": {
+        "jsCode": "const item = $input.first();\n\nif (item.binary && item.binary.data) {\n  item.binary.data.fileName = 'quote.png';\n  item.binary.data.mimeType = 'image/png';\n}\n\nreturn [item];\n"
+      },
+      "position": [
+        880,
+        1120
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/convert",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\"type\": 5}"
+      },
+      "position": [
+        240,
+        1312
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript4",
+      "parameters": {
+        "jsCode": "const webhook = $('Webhook').first().json.body ?? $('Webhook').first().json;\nconst subCmd = webhook.data.options[0];\nconst subName = subCmd.name;\nconst opts = subCmd.options || [];\nconst getOpt = (name) => opts.find((o) => o.name === name)?.value;\n\nlet reply = \"\";\n\nif (subName === \"length\") {\n  const dir = getOpt(\"direction\");\n  const val = Number(getOpt(\"value\"));\n  const extraInches = Number(getOpt(\"inches\") || 0);\n\n  if (dir === \"cm_to_ft\") {\n    const totalInches = val / 2.54;\n    let feet = Math.floor(totalInches / 12);\n    let inches = Math.round((totalInches - feet * 12) * 10) / 10;\n    if (inches === 12) {\n      feet += 1;\n      inches = 0;\n    }\n    reply = `📏 **${val} cm** = **${feet}'${inches}\"** (${(val / 30.48).toFixed(2)} ft)`;\n  } else {\n    const totalInches = val * 12 + extraInches;\n    const cm = Math.round(totalInches * 2.54 * 100) / 100;\n    const label = extraInches > 0 ? `${val}'${extraInches}\"` : `${val} ft`;\n    reply = `📏 **${label}** = **${cm} cm**`;\n  }\n}\n\nif (subName === \"temp\") {\n  const dir = getOpt(\"direction\");\n  const val = Number(getOpt(\"value\"));\n\n  if (dir === \"c_to_f\") {\n    const f = Math.round((val * 9 / 5 + 32) * 10) / 10;\n    reply = `🌡️ **${val} °C** = **${f} °F**`;\n  } else {\n    const c = Math.round(((val - 32) * 5 / 9) * 10) / 10;\n    reply = `🌡️ **${val} °F** = **${c} °C**`;\n  }\n}\n\nif (subName === \"currency\") {\n  const amount = Number(getOpt(\"amount\"));\n  const from = getOpt(\"from\");\n  const to = getOpt(\"to\");\n\n  if (from === to) {\n    reply = `💱 **${amount.toFixed(2)} ${from}** = **${amount.toFixed(2)} ${to}**`;\n  } else {\n    const host = \"api.frankfurter.dev\";\n    const data = await this.helpers.httpRequest({\n      method: 'GET',\n      url: `https://${host}/v1/latest?base=${from}&symbols=${to}`,\n      json: true\n    });\n    const rate = data.rates[to];\n    const converted = (amount * rate).toFixed(2);\n    reply = `💱 **${amount.toFixed(2)} ${from}** = **${converted} ${to}** *(Rate: 1 ${from} = ${rate} ${to})*`;\n  }\n}\n\nreturn [{\n  json: {\n    appId: webhook.application_id,\n    token: webhook.token,\n    content: reply\n  }\n}];\n"
+      },
+      "position": [
+        464,
+        1312
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "HTTP Request9",
+      "parameters": {
+        "jsonBody": "={{ JSON.stringify({ content: $json.content }) }}\n",
+        "method": "PATCH",
+        "options": {},
+        "sendBody": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.token }}/messages/@original\n"
+      },
+      "position": [
+        672,
+        1312
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "/echo",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ type: 4, data: { content: ($json.body ?? $json).data.options[0].value } }) }}\n"
+      },
+      "position": [
+        240,
+        1488
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript5",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${absender} just pulled ${ziel} close for a huuuuug! :3`,\n  `${absender} pulled ${ziel} close for a much needed hug`,\n  `${absender} and ${ziel} are so wholesome! they’re hugging! `,\n  `${absender} clearly needs a hug, as they just pulled close ${ziel}`,\n  `awwww, ${absender} and ${ziel} are hugging, super cute! `,\n  `${absender} gives ${ziel} a biiiiiiiig hug :3`\n];\n\nconst selbstTexte = [\n  `${absender} hugs themselve`,\n  `I think ${absender} is cold. Why does noone hug them?`,\n  `${absender} gives themselve some love with a big hug :3`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        1664
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "Code in JavaScript6",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${ziel} must be feeling pretty cozy, cause ${absender} is giving them a biiiig cuddle! :3`,\n  `who wants a cuddle? well ${absender} sure does because they’re cuddling ${ziel}! :3`,\n  `${absender} and ${ziel} are so adorable, they’re cuddling together :3`,\n  `${absender} and ${ziel} are so cute together, they’re cuddling!! :3`,\n  `hey, psssst ${ziel}, ${absender}  is cuddling with you, just in case you didn’t know :3`,\n  `awwwwww, ${absender} is cuddling with ${ziel}, super cute :3`,\n  `${ziel} looks cozy, getting a cuddle from ${absender} and all :3`\n];\n\nconst selbstTexte = [\n  `${absender} has a tight cuddle with themselve.`,\n  `awww, someone give ${absender} a cuddle now!`,\n  `${absender} cuddles themselve!`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        1824
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "Code in JavaScript7",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `hehe, ${absender} must be a cutie, ‘cause they just kissed ${ziel} :3`,\n  `awwwww, ${absender} and ${ziel} are kissing! :3`,\n  `woah, ${absender} and ${ziel} just kissed :0`,\n  `${absender} just pulled ${ziel} close for a kiss :3`,\n  `ooooooo, ${absender} and ${ziel} are kissing!! :3`,\n  `${ziel} must look pretty cute, because they just got a kiss from ${absender} :3\n`,\n  `woah look… ${absender} and ${ziel} are kissing :3`,\n  `hehe, ${ziel} just got a kiss from ${absender} :3`,\n  `${absender} has had enough, shush it ${ziel} :3`,\n  `${ziel} just got a big kiss from ${absender}, probably to shut them up :3`\n];\n\nconst selbstTexte = [\n  `${absender} gave themselve a kiss. Thats sweet... and kinda sad.`,\n  `${absender} gave themselve a kiss. Wait how???`,\n  `${absender} kisses themselve!`,\n  `${absender} got silly and kisses themselve.`,\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        2000
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/hug",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        1664
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/cuddle",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        1824
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/kiss",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        2000
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Respond to Webhook1",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "{\"type\": 5}"
+      },
+      "position": [
+        240,
+        2176
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript8",
+      "parameters": {
+        "jsCode": "const webhook = $('Webhook').first().json.body ?? $('Webhook').first().json;\n\nconst host = \"randomfox.ca\";\nconst data = await this.helpers.httpRequest({\n  method: 'GET',\n  url: `https://${host}/floof/`,\n  json: true\n});\n\nreturn [{\n  json: {\n    appId: webhook.application_id,\n    token: webhook.token,\n    imageUrl: data.image\n  }\n}];\n"
+      },
+      "position": [
+        464,
+        2176
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "HTTP Request10",
+      "parameters": {
+        "jsonBody": "={{ JSON.stringify({ embeds: [{ title: \"🦊 Random Fox\", color: 16744192, image: { url: $json.imageUrl } }] }) }}\n",
+        "method": "PATCH",
+        "options": {},
+        "sendBody": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.token }}/messages/@original\n"
+      },
+      "position": [
+        688,
+        2176
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    }
+  ],
+  "settings": {
+    "binaryMode": "separate",
+    "executionOrder": "v1"
+  }
+}
