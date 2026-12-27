@@ -9,7 +9,7 @@ Sillious is a small private Discord bot with some useful and fun features, power
 
 ## Prerequisites
 - **n8n Instance:** This bot was created and runs inside a self-hosted **n8n** workflow (`discord-bot.json`).
-- **Discord Application:** A Discord bot created in the [Discord Developer Portal](https://discord.com) with a valid **Bot Token** and **Public Key**.
+- **Discord Application:** A Discord bot created in the [Discord Developer Portal](https://discord.com/developers/home) with a valid **Bot Token** and **Public Key**.
 - **Signature Verification Proxy:** Because Discord requires cryptographic Ed25519 signature verification for webhook-based Interactions Endpoints (which n8n cannot handle natively out of the box), a lightweight proxy service is required in front of the n8n webhook to verify incoming requests and forward them to n8n.
 - **Registered Slash Commands:** To use the commands in Discord, they first need to be registered via the Discord API for your application/guild.
 - **External API Credentials (Optional):** Depending on the commands you use, you will need to configure credentials inside n8n (e.g., Sightengine API keys for `/aidetect` and your Discord Bot Token for API calls).
