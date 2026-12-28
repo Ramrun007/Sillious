@@ -1574,6 +1574,32 @@
       ],
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5
+    },
+    {
+      "name": "Code in JavaScript9",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${absender} boops ${ziel}! :3`,\n  `${absender} reaches out and gives ${ziel} a boop :3`,\n  `SUPRISE BOOP from ${absender} for ${ziel} :3`,\n  `${absender} gave ${ziel} a boop on their snout! :3`,\n  `${absender} has had enough, ${ziel}, shush it :3`,\n  `${absender} reached out their paw and booped ${ziel} on the snoot`,\n  `${ziel} I hope your snout isn’t sensitive, ‘cause ${absender} just booped it!`\n];\n\nconst selbstTexte = [\n  `${absender} gives themselve a boop! :3`,\n  `No one gave ${absender} a boop. So they made it themselve.`,\n  `YAY a boop for ${absender}! Ohh... it was themselve :c`,\n  `haha! ${absender} booped themselves accidentally… or was it purposeful?`,\n  `hehe, ${absender} booped themselves, silly`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        224,
+        2368
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/boop1",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        480,
+        2368
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
     }
   ],
   "settings": {
