@@ -55,6 +55,50 @@
         ]
       ]
     },
+    "Code in JavaScript10": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/bap",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript11": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/gnaw",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript12": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/lick",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript13": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/bite",
+            "type": "main"
+          }
+        ]
+      ]
+    },
     "Code in JavaScript2": {
       "main": [
         [
@@ -127,6 +171,17 @@
           {
             "index": 0,
             "node": "HTTP Request10",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript9": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/pat",
             "type": "main"
           }
         ]
@@ -378,11 +433,41 @@
             "type": "main"
           }
         ],
-        [],
-        [],
-        [],
-        [],
-        []
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript9",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript10",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript12",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript11",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript13",
+            "type": "main"
+          }
+        ]
       ]
     },
     "URL extrahieren": {
@@ -1457,7 +1542,7 @@
     {
       "name": "Code in JavaScript5",
       "parameters": {
-        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${absender} just pulled ${ziel} close for a huuuuug! :3`,\n  `${absender} pulled ${ziel} close for a much needed hug`,\n  `${absender} and ${ziel} are so wholesome! they’re hugging! `,\n  `${absender} clearly needs a hug, as they just pulled close ${ziel}`,\n  `awwww, ${absender} and ${ziel} are hugging, super cute! `,\n  `${absender} gives ${ziel} a biiiiiiiig hug :3`\n];\n\nconst selbstTexte = [\n  `${absender} hugs themselve`,\n  `I think ${absender} is cold. Why does noone hug them?`,\n  `${absender} gives themselve some love with a big hug :3`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${absender} just pulled ${ziel} close for a huuuuug! :3`,\n  `${absender} pulled ${ziel} close for a much needed hug`,\n  `${absender} and ${ziel} are so wholesome! they’re hugging! `,\n  `${absender} clearly needs a hug, as they just pulled close ${ziel}`,\n  `awwww, ${absender} and ${ziel} are hugging, super cute! `,\n  `${absender} gives ${ziel} a biiiiiiiig hug :3`\n];\n\nconst selbstTexte = [\n  `${absender} hugs themselve`,\n  `I think ${absender} is cold. Why does noone hug them?`,\n  `${absender} gives themselve some love with a big hug :3`,\n  `I think ${absender} is cold. Why does noone hug them?`,\n  `I think ${absender} is cold. Why does noone hug them?`,\n  `I think ${absender} is cold. Why does noone hug them?`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
       },
       "position": [
         240,
@@ -1578,25 +1663,129 @@
     {
       "name": "Code in JavaScript9",
       "parameters": {
-        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${absender} boops ${ziel}! :3`,\n  `${absender} reaches out and gives ${ziel} a boop :3`,\n  `SUPRISE BOOP from ${absender} for ${ziel} :3`,\n  `${absender} gave ${ziel} a boop on their snout! :3`,\n  `${absender} has had enough, ${ziel}, shush it :3`,\n  `${absender} reached out their paw and booped ${ziel} on the snoot`,\n  `${ziel} I hope your snout isn’t sensitive, ‘cause ${absender} just booped it!`\n];\n\nconst selbstTexte = [\n  `${absender} gives themselve a boop! :3`,\n  `No one gave ${absender} a boop. So they made it themselve.`,\n  `YAY a boop for ${absender}! Ohh... it was themselve :c`,\n  `haha! ${absender} booped themselves accidentally… or was it purposeful?`,\n  `hehe, ${absender} booped themselves, silly`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${ziel} must’ve been good today, as they just got a pat on the head from ${absender} :3`,\n  `hehe, ${ziel} just got a pat from ${absender} for good effort :3`,\n  `${ziel} just got a pat on the back from ${absender}, I wonder what that was for :3\n`,\n  `${ziel} just got a pat from ${absender}, good job! :3`,\n];\n\nconst selbstTexte = [\n  `I think ${absender} needs some attention… they just gave themself pats `,\n  `strange… ${absender} is patting themselves`,\n  `can someone check on ${absender}…? they’re giving themselves pats again `,\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
       },
       "position": [
-        224,
-        2368
+        240,
+        2336
       ],
       "type": "n8n-nodes-base.code",
       "typeVersion": 2
     },
     {
-      "name": "/boop1",
+      "name": "Code in JavaScript10",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `ooft, ${ziel} just got bapped by ${absender}, that looked like it hurt `,\n  `Is ${ziel} okay? ${absender} just bapped them`,\n  `oh no… ${absender} just bapped ${ziel}, I hope this doesn’t escalate :c`,\n  `hehe, ${absender} just bapped ${ziel}, they’re so silly :3`,\n];\n\nconst selbstTexte = [\n  `${absender} should be more forgiving, they just bapped themselves :c`,\n  `awww, ${absender} just bapped themselves, I hope they’re okay :c`,\n  `${absender} is kinda silly, they just bapped themselves :3`,\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        2496
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "Code in JavaScript11",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `hehe, ${absender} must be pretty hungry, their gnawing on ${ziel}! :3`,\n  `woah look… ${absender} just put their maw around ${ziel} and started gnawing :3\n`,\n  `ummm ${ziel}? you know ${absender}’s gnawing you right? `,\n  `must be a new kinda kiss or something… ${absender} just started gnawing on ${ziel} :3\n`,\n  `${absender} just started gnawing on ${ziel} :3`,\n  `umm ${ziel}, I think ${absender}’s a lil bored or something… they just started gnawing on you :3`,\n];\n\nconst selbstTexte = [\n  `can someone get ${absender} something to eat? they just started gnawing on themselves\n`,\n  `uhhh… ${absender} is gnawing themselves again `,\n  `oh ummm… ${absender} just started to gnaw themselves\n`,\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        2784
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "Code in JavaScript12",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `${ziel}’s fur must be pretty tasty, because ${absender} is licking it :3`,\n  `hey ${ziel}? … ${absender} is licking your fur again\n`,\n  `thats cute, ${absender} is licking ${ziel}’s fur! :3\n`,\n  `awwwwww, ${absender} is giving ${ziel} some lil licks :3`,\n  `${ziel} is gonna be pretty clean soon, ‘cause ${absender} is licking it like there’s no tomorrow :3`,\n  `woah look… ${absender} is licking ${ziel}, adorable! :3`,\n];\n\nconst selbstTexte = [\n  `uhmmm, ${absender} is licking themselves, strange… `,\n  `wait… I think ${absender} is licking themselves `,\n  `ooo look, ${absender} is gonna lick… themself, what? `,\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        2640
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "Code in JavaScript13",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `oww… ${absender} just bit ${ziel}, that looked like it hurt`,\n  `${absender} just bit ${ziel}, they look a lil hungry :3`,\n  `eek! ${absender} just bit ${ziel}! :c`,\n  `${absender} looks like their in a bitey mood today… considering they just bit ${ziel} and all`,\n  `${absender} looks angry, they just bit ${ziel}! :c`,\n  `${absender} might need a snack, they just bit ${ziel}… :3`,\n];\n\nconst selbstTexte = [\n  `${absender} might need a snack, they just bit themselves…`,\n  `can someone check on ${absender}? they keep biting themselves! :c`,\n  `${absender} should be more forgiving, they keep bitting themselves :c`,\n  `awww, ${absender} just bit themselves, I hope they’re okay :c`,\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        2944
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/bite",
       "parameters": {
         "options": {},
         "respondWith": "json",
         "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
       },
       "position": [
-        480,
-        2368
+        464,
+        2944
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/gnaw",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        2784
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/lick",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        2640
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/bap",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        2496
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "/pat",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        2336
       ],
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5
