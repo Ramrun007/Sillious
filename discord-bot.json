@@ -99,6 +99,17 @@
         ]
       ]
     },
+    "Code in JavaScript14": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "/carry",
+            "type": "main"
+          }
+        ]
+      ]
+    },
     "Code in JavaScript2": {
       "main": [
         [
@@ -467,6 +478,13 @@
             "node": "Code in JavaScript13",
             "type": "main"
           }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Code in JavaScript14",
+            "type": "main"
+          }
         ]
       ]
     },
@@ -504,8 +522,8 @@
         "responseMode": "responseNode"
       },
       "position": [
-        -736,
-        448
+        -896,
+        1360
       ],
       "type": "n8n-nodes-base.webhook",
       "typeVersion": 2.3
@@ -536,8 +554,8 @@
         "options": {}
       },
       "position": [
-        -560,
-        448
+        -704,
+        1360
       ],
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4
@@ -960,13 +978,36 @@
                   "version": 4
                 }
               }
+            },
+            {
+              "conditions": {
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "3eb4d2ee-7fe5-4655-ad60-eed5cf275c19",
+                    "leftValue": "={{ $json.body.data.name }}",
+                    "operator": {
+                      "name": "filter.operator.equals",
+                      "operation": "equals",
+                      "type": "string"
+                    },
+                    "rightValue": "carry"
+                  }
+                ],
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 4
+                }
+              }
             }
           ]
         }
       },
       "position": [
-        -320,
-        480
+        -272,
+        1232
       ],
       "type": "n8n-nodes-base.switch",
       "typeVersion": 3.5
@@ -979,8 +1020,8 @@
         "responseBody": "{\n  \"type\": 1,\n  \"data\": {\n    \"content\": \"Bot 1 Sillious\"\n  }\n}\n"
       },
       "position": [
-        -320,
-        320
+        -464,
+        1280
       ],
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5
@@ -1786,6 +1827,32 @@
       "position": [
         464,
         2336
+      ],
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5
+    },
+    {
+      "name": "Code in JavaScript14",
+      "parameters": {
+        "jsCode": "const body = $input.first().json.body ?? $input.first().json;\nconst options = body.data?.options ?? [];\n\nconst absenderId = String(body.member?.user?.id ?? body.user?.id ?? \"\");\nconst zielRaw = options.find((opt) => opt.type === 6)?.value ?? options[0]?.value;\nconst zielId = zielRaw !== undefined ? String(zielRaw) : undefined;\nconst nummer = options.find((opt) => opt.type === 4)?.value;\n\nconst absender = `<@${absenderId}>`;\nconst ziel = `<@${zielId}>`;\n\nconst normaleTexte = [\n  `woah look! ${absender} just picked ${ziel} up! :3`,\n  `hehe, I wonder where ${ziel} is going, since ${absender} just picked them right up :3',\n  `mwehehehe, ${absender} just picked up ${ziel} I wonder what that’s about :3`,\n  `hehe, ${absender} is carrying ${ziel} in their arms, cute :3`\n];\n\nconst selbstTexte = [\n  `uhh… ${absender} just tried to carry themselves`,\n  `hmmm, I think ${absender} is a lil confused, they just tried to pick themselves up`,\n  `${absender} ignores all the physics and carries themselve around :0`\n];\n\nconst istSelbst = Boolean(absenderId && zielId && absenderId === zielId);\nconst pool = istSelbst ? selbstTexte : normaleTexte;\n\nconst index = (nummer >= 1 && nummer <= pool.length)\n  ? nummer - 1\n  : Math.floor(Math.random() * pool.length);\n\nreturn [{ json: { text: pool[index] } }];\n"
+      },
+      "position": [
+        240,
+        3104
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "name": "/carry",
+      "parameters": {
+        "options": {},
+        "respondWith": "json",
+        "responseBody": "={\n  \"type\": 4,\n  \"data\": {\n    \"content\": {{ JSON.stringify($json.text) }}\n  }\n}\n"
+      },
+      "position": [
+        464,
+        3104
       ],
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5
