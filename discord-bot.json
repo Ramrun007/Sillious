@@ -33,6 +33,17 @@
         ]
       ]
     },
+    "Check Server Role": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "If3",
+            "type": "main"
+          }
+        ]
+      ]
+    },
     "Code in JavaScript": {
       "main": [
         [
@@ -220,17 +231,6 @@
         ]
       ]
     },
-    "HTTP Request11": {
-      "main": [
-        [
-          {
-            "index": 0,
-            "node": "If1",
-            "type": "main"
-          }
-        ]
-      ]
-    },
     "HTTP Request3": {
       "main": [
         [
@@ -324,6 +324,24 @@
           {
             "index": 0,
             "node": "Embed bauen",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "If3": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "If1",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "HTTP Request11",
             "type": "main"
           }
         ]
@@ -504,7 +522,7 @@
         [
           {
             "index": 0,
-            "node": "HTTP Request11",
+            "node": "Check Server Role",
             "type": "main"
           }
         ]
@@ -1130,7 +1148,7 @@
         "options": {}
       },
       "position": [
-        896,
+        1120,
         368
       ],
       "type": "n8n-nodes-base.if",
@@ -1144,10 +1162,10 @@
         "options": {},
         "sendBody": true,
         "specifyBody": "json",
-        "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
+        "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original"
       },
       "position": [
-        1104,
+        1328,
         464
       ],
       "type": "n8n-nodes-base.httpRequest",
@@ -1187,7 +1205,7 @@
         "url": "https://api.sightengine.com/1.0/check.json"
       },
       "position": [
-        1104,
+        1328,
         272
       ],
       "retryOnFail": true,
@@ -1200,7 +1218,7 @@
         "jsCode": "const res = $input.first().json;\nconst meta = $('URL extrahieren').first().json;\n\nlet nachricht = \"\";\n\nif (res.status !== \"success\" || res.type?.ai_generated === undefined) {\n  const fehler = res.error?.message ?? \"The image could not be loaded or verified.\";\n  nachricht = `❌ **Error:** ${fehler}`;\n} else {\n  const score = res.type.ai_generated; // Wert zwischen 0 und 1\n  const prozent = Math.round(score * 1000) / 10; // z. B. 94.3\n\n  let bewertung = \"🟢 Most likely human made\";\n  if (prozent >= 75) {\n    bewertung = \"🔴 Most likely AI\";\n  } else if (prozent >= 40) {\n    bewertung = \"🟡 Not sure\";\n  }\n\n  nachricht = `**AI-Analysis**\\nPropability: **${prozent} %**\\nResult: ${bewertung}`;\n}\n\nreturn [{\n  json: {\n    nachricht,\n    imageUrl: meta.imageUrl,\n    appId: meta.appId,\n    interactionToken: meta.interactionToken\n  }\n}];\n"
       },
       "position": [
-        1328,
+        1552,
         272
       ],
       "type": "n8n-nodes-base.code",
@@ -1217,7 +1235,7 @@
         "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
       },
       "position": [
-        1536,
+        1760,
         272
       ],
       "type": "n8n-nodes-base.httpRequest",
@@ -1869,14 +1887,72 @@
       "typeVersion": 1.5
     },
     {
-      "name": "HTTP Request11",
+      "credentials": {
+        "discordBotApi": {
+          "id": "y106myOO4VR0YD3N",
+          "name": "Discord Bot account"
+        }
+      },
+      "name": "Check Server Role",
+      "onError": "continueRegularOutput",
       "parameters": {
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "discordBotApi",
         "options": {},
         "url": "=https://discord.com/api/v10/guilds/1457531083175235702/members/{{ $('Webhook').first().json.body.member?.user?.id ?? $('Webhook').first().json.body.user?.id }}"
       },
       "position": [
         688,
         368
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "name": "If3",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "e8c57d68-687b-44ed-b5e5-a16b7444099d",
+              "leftValue": "=={{ $json.roles }}",
+              "operator": {
+                "operation": "contains",
+                "type": "string"
+              },
+              "rightValue": "1588303659782119626"
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        912,
+        368
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4
+    },
+    {
+      "name": "HTTP Request11",
+      "parameters": {
+        "jsonBody": "{\n  \"content\": \"🔒 **Access Restricted:** You need the required role on the Sillious Support Server to use `/aidetect`.\"\n}\n",
+        "method": "PATCH",
+        "options": {},
+        "sendBody": true,
+        "specifyBody": "json",
+        "url": "=https://discord.com/api/v10/webhooks/{{ $('URL extrahieren').first().json.appId }}/{{ $('URL extrahieren').first().json.interactionToken }}/messages/@original"
+      },
+      "position": [
+        1104,
+        480
       ],
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5
