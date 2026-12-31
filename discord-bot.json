@@ -1129,7 +1129,7 @@
           "conditions": [
             {
               "id": "939bc03f-bd5b-4cdb-ac17-f864319fa5bf",
-              "leftValue": "=={{ $('URL extrahieren').first().json.imageUrl }}\n",
+              "leftValue": "={{ $('URL extrahieren').first().json.imageUrl }}\n",
               "operator": {
                 "operation": "notEmpty",
                 "singleValue": true,
@@ -1193,7 +1193,7 @@
             },
             {
               "name": "url",
-              "value": "=={{ $('URL extrahieren').first().json.imageUrl }}"
+              "value": "={{ $('URL extrahieren').first().json.imageUrl }}"
             },
             {
               "name": "api_user",
@@ -1951,8 +1951,8 @@
         "url": "=https://discord.com/api/v10/webhooks/{{ $('URL extrahieren').first().json.appId }}/{{ $('URL extrahieren').first().json.interactionToken }}/messages/@original"
       },
       "position": [
-        1104,
-        480
+        1120,
+        544
       ],
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5
