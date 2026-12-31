@@ -7,8 +7,9 @@ Sillious is a small private Discord bot with some useful and fun features, power
 > You don't need to set up your own server! You can add the official hosted instance directly to your Discord server or your personal account (for DMs & group chats) using the **[Official Invite Link](https://discord.com/oauth2/authorize?client_id=1584277009427865711)**.
 
 ## Features (as of 28.12.2026)
-- **Fun & Social:** `/boop`, `/hug`, `/cuddle`, `/kiss`, `/pat`, `/bap`, `/lick`, `/gnaw`, `/bite`, `/carry`, `/fox`
-- **Utilities:** `/convert`, `/bookmark`, `/quote`, `/since`, `/echo`, `/aidetect` *(Restricted Access)*
+- **Social:** `/boop`, `/hug`, `/cuddle`, `/kiss`, `/pat`, `/bap`, `/lick`, `/gnaw`, `/bite`, `/carry`
+- **Fun:** `/quote`, `/fox`
+- **Utilities:** `/aidetect` *(Restricted Access)*, `/convert`, `/bookmark`, `/quote`, `/since`, `/echo`
 - **General:** `/info`, `/credits`
 
 ## Prerequisites
