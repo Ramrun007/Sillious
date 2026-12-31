@@ -220,6 +220,17 @@
         ]
       ]
     },
+    "HTTP Request11": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "If1",
+            "type": "main"
+          }
+        ]
+      ]
+    },
     "HTTP Request3": {
       "main": [
         [
@@ -493,7 +504,7 @@
         [
           {
             "index": 0,
-            "node": "If1",
+            "node": "HTTP Request11",
             "type": "main"
           }
         ]
@@ -1119,7 +1130,7 @@
         "options": {}
       },
       "position": [
-        672,
+        896,
         368
       ],
       "type": "n8n-nodes-base.if",
@@ -1136,7 +1147,7 @@
         "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
       },
       "position": [
-        880,
+        1104,
         464
       ],
       "type": "n8n-nodes-base.httpRequest",
@@ -1176,7 +1187,7 @@
         "url": "https://api.sightengine.com/1.0/check.json"
       },
       "position": [
-        880,
+        1104,
         272
       ],
       "retryOnFail": true,
@@ -1189,7 +1200,7 @@
         "jsCode": "const res = $input.first().json;\nconst meta = $('URL extrahieren').first().json;\n\nlet nachricht = \"\";\n\nif (res.status !== \"success\" || res.type?.ai_generated === undefined) {\n  const fehler = res.error?.message ?? \"The image could not be loaded or verified.\";\n  nachricht = `❌ **Error:** ${fehler}`;\n} else {\n  const score = res.type.ai_generated; // Wert zwischen 0 und 1\n  const prozent = Math.round(score * 1000) / 10; // z. B. 94.3\n\n  let bewertung = \"🟢 Most likely human made\";\n  if (prozent >= 75) {\n    bewertung = \"🔴 Most likely AI\";\n  } else if (prozent >= 40) {\n    bewertung = \"🟡 Not sure\";\n  }\n\n  nachricht = `**AI-Analysis**\\nPropability: **${prozent} %**\\nResult: ${bewertung}`;\n}\n\nreturn [{\n  json: {\n    nachricht,\n    imageUrl: meta.imageUrl,\n    appId: meta.appId,\n    interactionToken: meta.interactionToken\n  }\n}];\n"
       },
       "position": [
-        1104,
+        1328,
         272
       ],
       "type": "n8n-nodes-base.code",
@@ -1206,7 +1217,7 @@
         "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
       },
       "position": [
-        1312,
+        1536,
         272
       ],
       "type": "n8n-nodes-base.httpRequest",
@@ -1856,6 +1867,19 @@
       ],
       "type": "n8n-nodes-base.respondToWebhook",
       "typeVersion": 1.5
+    },
+    {
+      "name": "HTTP Request11",
+      "parameters": {
+        "options": {},
+        "url": "=https://discord.com/api/v10/guilds/1457531083175235702/members/{{ $('Webhook').first().json.body.member?.user?.id ?? $('Webhook').first().json.body.user?.id }}"
+      },
+      "position": [
+        688,
+        368
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
     }
   ],
   "settings": {
