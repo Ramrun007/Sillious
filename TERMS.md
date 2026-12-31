@@ -14,6 +14,8 @@ Sillious provides entertainment, social interaction, and utility commands (inclu
 
 * **Free Access:** Sillious is currently provided completely free of charge.
 * **Future Changes:** We reserve the right to modify, suspend, or discontinue any features of the Bot at any time, or to introduce paid features in the future upon updating these Terms.
+* **Restricted Features:** Certain resource-intensive commands (such as `/aidetect`) are restricted to authorised or whitelisted users only due to external API rate limits and capacity constraints. We reserve the right to grant or revoke access to these features at our sole discretion.
+
 
 ## 3. Acceptable Use
 You agree to use Sillious responsibly and lawfully. Specifically, you must **not**:
