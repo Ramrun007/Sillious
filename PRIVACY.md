@@ -39,7 +39,7 @@ To provide specific features, Sillious transmits limited data to external APIs w
 
 | Command(s) | Third-Party Service | Data Transmitted | Purpose |
 | :--- | :--- | :--- | :--- |
-| `/aidetect` | **Sightengine** (`sightengine.com`) | Submitted media/image URL| AI-generated content detection |
+| `/aidetect` *(Restricted Access)* | **Sightengine** (`sightengine.com`) | Submitted media/image URL| AI-generated content detection |
 | `/quote` | **Typefully Worker API** (`typefully.workers.dev`) | Message text, Author Username, Avatar URL | Generating a visual quote image |
 | `/fox` | **RandomFox** (`randomfox.ca`) | API request (no user data sent) | Fetching random fox images |
 | *All Commands* | **Cloudflare** (`cloudflare.com`) | Encrypted network traffic / metadata | Secure tunneling & DDoS protection |
