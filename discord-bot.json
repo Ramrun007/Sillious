@@ -1129,13 +1129,12 @@
           "conditions": [
             {
               "id": "939bc03f-bd5b-4cdb-ac17-f864319fa5bf",
-              "leftValue": "={{ $('URL extrahieren').first().json.imageUrl }}\n",
+              "leftValue": "={{ $('URL extrahieren').first().json.imageUrl }}",
               "operator": {
-                "operation": "notEmpty",
-                "singleValue": true,
+                "operation": "startsWith",
                 "type": "string"
               },
-              "rightValue": ""
+              "rightValue": "http"
             }
           ],
           "options": {
@@ -1149,7 +1148,7 @@
       },
       "position": [
         1120,
-        368
+        272
       ],
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4
@@ -1166,7 +1165,7 @@
       },
       "position": [
         1328,
-        464
+        368
       ],
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5
@@ -1206,7 +1205,7 @@
       },
       "position": [
         1328,
-        272
+        176
       ],
       "retryOnFail": true,
       "type": "n8n-nodes-base.httpRequest",
@@ -1218,8 +1217,8 @@
         "jsCode": "const res = $input.first().json;\nconst meta = $('URL extrahieren').first().json;\n\nlet nachricht = \"\";\n\nif (res.status !== \"success\" || res.type?.ai_generated === undefined) {\n  const fehler = res.error?.message ?? \"The image could not be loaded or verified.\";\n  nachricht = `❌ **Error:** ${fehler}`;\n} else {\n  const score = res.type.ai_generated; // Wert zwischen 0 und 1\n  const prozent = Math.round(score * 1000) / 10; // z. B. 94.3\n\n  let bewertung = \"🟢 Most likely human made\";\n  if (prozent >= 75) {\n    bewertung = \"🔴 Most likely AI\";\n  } else if (prozent >= 40) {\n    bewertung = \"🟡 Not sure\";\n  }\n\n  nachricht = `**AI-Analysis**\\nPropability: **${prozent} %**\\nResult: ${bewertung}`;\n}\n\nreturn [{\n  json: {\n    nachricht,\n    imageUrl: meta.imageUrl,\n    appId: meta.appId,\n    interactionToken: meta.interactionToken\n  }\n}];\n"
       },
       "position": [
-        1552,
-        272
+        1536,
+        176
       ],
       "type": "n8n-nodes-base.code",
       "typeVersion": 2
@@ -1235,8 +1234,8 @@
         "url": "=https://discord.com/api/v10/webhooks/{{ $json.appId }}/{{ $json.interactionToken }}/messages/@original\n"
       },
       "position": [
-        1760,
-        272
+        1744,
+        176
       ],
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5
@@ -1952,7 +1951,7 @@
       },
       "position": [
         1120,
-        544
+        464
       ],
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5
