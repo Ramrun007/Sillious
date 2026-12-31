@@ -9,7 +9,7 @@ Sillious is a small private Discord bot with some useful and fun features, power
 ## Features (as of 28.12.2026)
 - **Social:** `/boop`, `/hug`, `/cuddle`, `/kiss`, `/pat`, `/bap`, `/lick`, `/gnaw`, `/bite`, `/carry`
 - **Fun:** `/quote`, `/fox`
-- **Utilities:** `/aidetect` *(Restricted Access)*, `/convert`, `/bookmark`, `/quote`, `/since`, `/echo`
+- **Utilities:** `/aidetect` *(Restricted Access)*, `/convert`, `/bookmark`, `/since`, `/echo`
 - **General:** `/info`, `/credits`
 
 ## Prerequisites
